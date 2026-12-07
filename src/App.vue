@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import HelloWorld from "./components/HelloWorld.vue";
+import { BaseButton } from "./shared/ui/Button";
 </script>
 
 <template>
-  <HelloWorld />
+  <BaseButton> привет</BaseButton>
 </template>
