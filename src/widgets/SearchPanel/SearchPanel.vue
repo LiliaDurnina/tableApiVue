@@ -1,18 +1,30 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import { ClearButton } from "../../features/ClearButton";
+import { mydebounce } from "../../shared/libs";
+import { NameChanged } from "../../shared/model/NameChanged";
 import { BaseInput } from "../../shared/ui/Input";
 
-const nameInput = ref("");
-const clearName = () => {
+const debounceName = mydebounce((newValue) => NameChanged(newValue), 800);
+
+const nameInput = ref<string>("");
+const handleInput = (newValue: string): void => {
+  nameInput.value = newValue;
+  debounceName(newValue);
+};
+
+const handleClearName = () => {
   nameInput.value = "";
+
+  debounceName.clearTimer();
+  NameChanged("");
 };
 </script>
 
 <template>
   <div class="search-panel">
-    <BaseInput v-model="nameInput" />
-    <ClearButton :handle-clear="clearName" />
+    <BaseInput :model-value="nameInput" @update:model-value="handleInput" />
+    <ClearButton :handle-clear="handleClearName" />
   </div>
 </template>
 <style scoped>
