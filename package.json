@@ -12,6 +12,7 @@
     "type-check": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json"
   },
   "dependencies": {
+    "effector": "^23.5.2",
     "eslint": "^10.16.0",
     "vue": "^3.5.46"
   },

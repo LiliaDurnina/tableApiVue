@@ -34,12 +34,18 @@ button {
   font-weight: 500;
   font-family: inherit;
   cursor: pointer;
-  transition: border-color 0.25s;
+  transition:
+    border-color 0.25s,
+    transform 0.25s;
+
+  &:active {
+    transform: scale(0.97);
+  }
 
   &:hover {
     border-color: #8575bc;
   }
-  &:focus,
+
   &:focus-visible {
     outline: 4px auto #2f2f2f;
   }
