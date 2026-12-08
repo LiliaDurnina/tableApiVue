@@ -25,6 +25,7 @@ const computedClass = computed(() => ({
 button {
   background-color: var(--btn-bg-color);
   color: var(--btn-text-color);
+  border-color: #8575bc;
   width: auto;
   border: 1px solid transparent;
   border-radius: 8px;
@@ -34,6 +35,7 @@ button {
   font-family: inherit;
   cursor: pointer;
   transition: border-color 0.25s;
+
   &:hover {
     border-color: #8575bc;
   }
