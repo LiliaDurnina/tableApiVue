@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useUnit } from "effector-vue/composition";
-import { $filterName } from "../../shared/model/nameStoreEffector";
+import { $filterName } from "../../shared/model/filterName/nameStoreEffector";
 
 const filterName = useUnit($filterName);
 </script>

@@ -2,7 +2,7 @@
 import { ref } from "vue";
 import { ClearButton } from "../../features/ClearButton";
 import { mydebounce } from "../../shared/libs";
-import { NameChanged } from "../../shared/model/NameChanged";
+import { NameChanged } from "../../shared/model/filterName/NameChanged";
 import { BaseInput } from "../../shared/ui/Input";
 
 const debounceName = mydebounce((newValue) => NameChanged(newValue), 800);
