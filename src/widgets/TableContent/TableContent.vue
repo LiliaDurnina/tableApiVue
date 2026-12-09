@@ -6,7 +6,7 @@ import { UserTableBody } from "../../entities/UserTableBody";
 
 <template>
   <div class="table-wrapper">
-    <Table>
+    <table>
       <thead class="thead">
         <tr>
           <th>name</th>
@@ -21,7 +21,7 @@ import { UserTableBody } from "../../entities/UserTableBody";
       <tbody>
         <UserTableBody />
       </tbody>
-    </Table>
+    </table>
   </div>
 </template>
 <style scoped>
