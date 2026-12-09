@@ -19,19 +19,19 @@ const error = useUnit($error);
 
     <div v-if="error">не удалось загрузить пользователей</div>
     <div v-else-if="isLoading">загрузка..</div>
-    <div v-else>
+    <template v-else>
       <SeacrhLabel />
       <TableContent />
       <div class="load-more">
         <LoadMoreButton />
       </div>
-    </div>
+    </template>
   </div>
 </template>
 
 <style scoped>
 .wrapper {
-  margin: 10px 20px;
+  margin: 50px 25px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;

@@ -27,6 +27,7 @@ const handleClearName = () => {
     <ClearButton :handle-clear="handleClearName" />
   </div>
 </template>
+
 <style scoped>
 .search-panel {
   display: flex;

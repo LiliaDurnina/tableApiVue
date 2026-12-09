@@ -13,7 +13,9 @@ const displayUsers = computed(() => {
 </script>
 
 <template>
-  <div v-if="displayUsers.length === 0">Соотвествий не найдено</div>
+  <tr v-if="displayUsers.length === 0">
+    <td colspan="7" class="table-text">Соотвествий не найдено</td>
+  </tr>
   <tr v-for="(person, index) in displayUsers" v-else :key="index">
     <td>{{ `${person.name.first} ${person.name.last}` }}</td>
     <td>
@@ -28,6 +30,10 @@ const displayUsers = computed(() => {
 </template>
 
 <style scoped>
+.table-text {
+  width: 100%;
+  text-align: center;
+}
 td {
   border: 1px solid #231d28;
   padding: 8px 12px;
